@@ -1,13 +1,13 @@
-package dev.bigun.ledgerline;
+package io.github.bigunhe.splitbuddy;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class LedgerlineApplication {
+public class SplitBuddyApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(LedgerlineApplication.class, args);
+		SpringApplication.run(SplitBuddyApplication.class, args);
 	}
 
 }

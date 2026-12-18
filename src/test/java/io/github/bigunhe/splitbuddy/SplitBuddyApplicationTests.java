@@ -1,4 +1,4 @@
-package dev.bigun.ledgerline;
+package io.github.bigunhe.splitbuddy;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Import;
 
 @Import(TestcontainersConfiguration.class)
 @SpringBootTest
-class LedgerlineApplicationTests {
+class SplitBuddyApplicationTests {
 
 	@Test
 	void contextLoads() {

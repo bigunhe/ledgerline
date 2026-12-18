@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>dev.bigun</groupId>
-	<artifactId>ledgerline</artifactId>
+	<artifactId>split-buddy</artifactId>
+	<name>split-buddy</name>
+	<description>Group expense splitter built on a double-entry ledger</description>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
 	<url/>
 	<licenses>
 		<license/>

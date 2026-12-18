@@ -2,15 +2,15 @@ services:
   postgres:
     image: postgres:17-alpine
     environment:
-      POSTGRES_DB: ledgerline
-      POSTGRES_USER: ledgerline
+      POSTGRES_DB: splitbuddy
+      POSTGRES_USER: splitbuddy
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     ports:
       - "127.0.0.1:5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ledgerline -d ledgerline"]
+      test: ["CMD-SHELL", "pg_isready -U splitbuddy -d splitbuddy"]
       interval: 5s
       timeout: 3s
       retries: 10
